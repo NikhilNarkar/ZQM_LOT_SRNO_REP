@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Insp Lot Wise Serial Numbers"
+  },
+  "ui5AppDetails": {
+    "appId": "zqmlotsrnrep"
+  },
+  "navigation": {
+    "targetMappingId": "ZQM_LOT_SRN_REP_UI5R_TM",
+    "semanticObject": "zqm_lot_srn_rep",
+    "action": "Display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "ZQM_LOT_SRN_REP_UI5R_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Insp Lot Wise Serial Numbers",
+        "icon": "sap-icon://list"
+      }
+    }
+  ]
+}

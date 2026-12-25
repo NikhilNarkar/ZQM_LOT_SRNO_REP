@@ -1,0 +1,7 @@
+@EndUserText.label: 'Service Definition for Inspection Lot Serial Report'
+define service ZSD_INSPLOT_SRNO {
+  expose ZC_INSPLOT_SRNO_HDR  as InspectionLotHeader;
+  expose ZC_INSPLOT_SRNO_ITEM as InspectionLotSerials;
+  expose zi_srno_lot_vh;
+  expose ZI_INSPLOT_UNIT_VH;
+}
